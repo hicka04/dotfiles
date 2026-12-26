@@ -6,12 +6,15 @@
     <string>dev.hicka04.setenvs</string>
     <key>ProgramArguments</key>
     <array>
-      <string>/bin/launchctl</string>
-      <string>setenv</string>
-      <string>DOTFILES_HOME</string>
-      <string>/Users/{username}/ghq/github.com/hicka04/dotfiles</string>
-      <string>XDG_CONFIG_HOME</string>
-      <string>/Users/{username}/ghq/github.com/hicka04/dotfiles/.config</string>
+      <string>/bin/sh</string>
+      <string>-c</string>
+      <string>
+        DOTFILES_HOME="$HOME/ghq/github.com/hicka04/dotfiles"
+        XDG_CONFIG_HOME="$DOTFILES_HOME/.config"
+        /bin/launchctl setenv \
+          DOTFILES_HOME "$DOTFILES_HOME" \
+          XDG_CONFIG_HOME "$XDG_CONFIG_HOME"
+      </string>
     </array>
     <key>RunAtLoad</key>
     <true/>
