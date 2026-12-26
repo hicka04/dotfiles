@@ -21,8 +21,7 @@ ghq get git@github.com:hicka04/dotfiles.git
 ## Configure env
 ```
 mkdir -p $HOME/Library/LaunchAgents/
-cp setenvs.plist $HOME/Library/LaunchAgents/dev.hicka04.setenvs.plist
-vim $HOME/Library/LaunchAgents/dev.hicka04.setenvs.plist # replace {username}
+ln -s $HOME/ghq/github.com/hicka04/dotfiles/setenvs.plist $HOME/Library/LaunchAgents/dev.hicka04.setenvs.plist
 launchctl load $HOME/Library/LaunchAgents/dev.hicka04.setenvs.plist
 ```
 

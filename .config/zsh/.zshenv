@@ -5,4 +5,3 @@ export ZIM_HOME=${XDG_CACHE_HOME}/zim
 export JAVA_HOME="${HOME}/Applications/Android Studio.app/Contents/jbr/Contents/Home"
 export PATH="$PATH:${HOME}/Library/Android/sdk/platform-tools:${HOME}/Library/Application Support/JetBrains/Toolbox/scripts"
 export PATH="$PATH:${HOME}/.local/bin"
-export CLAUDE_CONFIG_DIR="${XDG_CONFIG_HOME}"/claude
