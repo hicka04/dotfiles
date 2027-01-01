@@ -46,8 +46,8 @@ mise bootstrap packages apply
 
 ## Configure git
 ```
-git config --global user.name hicka04
-git config --global user.email hicka04@gmail.com
+git config --file $XDG_CONFIG_HOME/git/config.local user.name hicka04
+git config --file $XDG_CONFIG_HOME/git/config.local user.email hicka04@gmail.com
 ```
 
 ## Configure karabiner

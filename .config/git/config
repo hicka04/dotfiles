@@ -23,3 +23,5 @@
         autostash = true
         abbreviateCommands = true
         updateRefs = true
+[include]
+        path = config.local
