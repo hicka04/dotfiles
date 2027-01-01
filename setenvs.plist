@@ -12,10 +12,12 @@
         DOTFILES_HOME="$HOME/ghq/github.com/hicka04/dotfiles"
         XDG_CONFIG_HOME="$DOTFILES_HOME/.config"
         CLAUDE_CONFIG_DIR="$XDG_CONFIG_HOME/claude"
+        ANDROID_USER_HOME="$HOME/.android"
         /bin/launchctl setenv \
           DOTFILES_HOME "$DOTFILES_HOME" \
           XDG_CONFIG_HOME "$XDG_CONFIG_HOME" \
-          CLAUDE_CONFIG_DIR "$CLAUDE_CONFIG_DIR"
+          CLAUDE_CONFIG_DIR "$CLAUDE_CONFIG_DIR" \
+          ANDROID_USER_HOME "$ANDROID_USER_HOME"
       </string>
     </array>
     <key>RunAtLoad</key>
