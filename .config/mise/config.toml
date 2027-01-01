@@ -33,3 +33,15 @@ adopt = true
 "brew-cask:slack" = "latest"
 "brew-cask:visual-studio-code" = "latest"
 "brew-cask:vivaldi" = "latest"
+
+[bootstrap.files."/etc/zshenv"]
+os = "macos"
+source = "../../zshenv"
+replace = true
+
+[bootstrap.directories."~/.local/state/zsh"]
+
+[dotfiles]
+"~/.config/karabiner" = { source = "../karabiner" }
+"~/Library/LaunchAgents/dev.hicka04.setenvs.plist" = { source = "../../setenvs.plist" }
+"~/Library/Developer/Xcode/UserData/FontAndColorThemes/Monokai.xccolortheme" = { source = "../../Xcode/Monokai.xccolortheme" }
