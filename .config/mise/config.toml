@@ -25,6 +25,7 @@ adopt = true
 "brew-cask:arc" = "latest"
 "brew-cask:chatgpt" = "latest"
 "brew-cask:cmux" = "latest"
+"brew-cask:font-myricam" = "latest"
 "brew-cask:ghostty" = "latest"
 "brew-cask:google-japanese-ime" = "latest"
 "brew-cask:jetbrains-toolbox" = "latest"
