@@ -44,12 +44,6 @@ mise install
 mise bootstrap packages apply
 ```
 
-## Configure git
-```
-git config --global user.name hicka04
-git config --global user.email hicka04@gmail.com
-```
-
 ## Configure karabiner
 ```
 ln -s $XDG_CONFIG_HOME/karabiner ~/.config/karabiner
