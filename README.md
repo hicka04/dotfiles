@@ -4,54 +4,19 @@
 curl https://mise.run | sh
 ```
 
-## Install ghq
-```
-mise use -g ghq
-```
-
 ## Clone
 ### Connect to GitHub using ssh
 https://docs.github.com/ja/authentication/connecting-to-github-with-ssh
 
 ### Get
 ```
-ghq get git@github.com:hicka04/dotfiles.git
+git clone git@github.com:hicka04/dotfiles.git $HOME/ghq/github.com/hicka04/dotfiles
 ```
 
-## Configure env
+## Bootstrap
 ```
-mkdir -p $HOME/Library/LaunchAgents/
-ln -s $HOME/ghq/github.com/hicka04/dotfiles/setenvs.plist $HOME/Library/LaunchAgents/dev.hicka04.setenvs.plist
-launchctl load $HOME/Library/LaunchAgents/dev.hicka04.setenvs.plist
+export XDG_CONFIG_HOME=$HOME/ghq/github.com/hicka04/dotfiles/.config
+$HOME/.local/bin/mise bootstrap
 ```
 
 Reboot
-
-## Configure zsh
-```
-sudo ln -s $DOTFILES_HOME/zshenv /etc/zshenv
-```
-
-Relaunch terminal
-
-```
-mkdir -p $(dirname $HISTFILE) && touch $HISTFILE
-```
-
-## Install commands and apps
-```
-mise install
-mise bootstrap packages apply
-```
-
-## Configure karabiner
-```
-ln -s $XDG_CONFIG_HOME/karabiner ~/.config/karabiner
-```
-
-## Configure Xcode
-### Color theme
-```
-mkdir -p ~/Library/Developer/Xcode/UserData/FontAndColorThemes/
-ln -s ~/ghq/github.com/hicka04/dotfiles/Xcode/Monokai.xccolortheme ~/Library/Developer/Xcode/UserData/FontAndColorThemes/Monokai.xccolortheme
-```
