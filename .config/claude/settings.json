@@ -7,11 +7,16 @@
       "Bash(gh pr checks:*)",
       "Bash(gh pr status:*)",
       "Bash(gh pr create:*)",
+      "Bash(gh pr edit:*)",
       "Bash(gh repo view:*)",
       "Bash(git add:*)",
       "Bash(git commit:*)",
       "Bash(git mv:*)",
+      "Bash(git push:*)",
       "WebFetch(domain:raw.githubusercontent.com)"
+    ],
+    "ask": [
+      "Bash(gh pr merge:*)"
     ],
     "defaultMode": "plan"
   },
