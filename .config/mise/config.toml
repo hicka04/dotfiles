@@ -43,5 +43,6 @@ replace = true
 
 [dotfiles]
 "~/.config/karabiner" = { source = "../karabiner" }
-"~/Library/LaunchAgents/dev.hicka04.setenvs.plist" = { source = "../../setenvs.plist" }
+"~/Library/LaunchAgents/dev.hicka04.setenvs.home.plist" = { source = "../../LaunchAgents/dev.hicka04.setenvs.home.plist" }
+"~/Library/LaunchAgents/dev.hicka04.setenvs.xdg.plist" = { source = "../../LaunchAgents/dev.hicka04.setenvs.xdg.plist" }
 "~/Library/Developer/Xcode/UserData/FontAndColorThemes/Monokai.xccolortheme" = { source = "../../Xcode/Monokai.xccolortheme" }
