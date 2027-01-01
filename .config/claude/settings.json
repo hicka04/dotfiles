@@ -6,6 +6,7 @@
       "Bash(gh pr diff:*)",
       "Bash(gh pr checks:*)",
       "Bash(gh pr status:*)",
+      "Bash(gh pr create:*)",
       "Bash(gh repo view:*)",
       "Bash(git add:*)",
       "Bash(git commit:*)",
