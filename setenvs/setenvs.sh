@@ -1,0 +1,10 @@
+#!/bin/sh
+
+DOTFILES_HOME="$(cd "$(dirname "$0")/.." && pwd)"
+XDG_CONFIG_HOME="$DOTFILES_HOME/.config"
+CLAUDE_CONFIG_DIR="$XDG_CONFIG_HOME/claude"
+
+/bin/launchctl setenv \
+  DOTFILES_HOME "$DOTFILES_HOME" \
+  XDG_CONFIG_HOME "$XDG_CONFIG_HOME" \
+  CLAUDE_CONFIG_DIR "$CLAUDE_CONFIG_DIR"
