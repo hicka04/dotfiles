@@ -15,7 +15,7 @@ git clone git@github.com:hicka04/dotfiles.git $HOME/ghq/github.com/hicka04/dotfi
 
 ## Bootstrap
 ```
-export XDG_CONFIG_HOME=$HOME/ghq/github.com/hicka04/dotfiles/.config
+export MISE_CONFIG_DIR=$HOME/ghq/github.com/hicka04/dotfiles/.config/mise
 $HOME/.local/bin/mise bootstrap
 ```
 

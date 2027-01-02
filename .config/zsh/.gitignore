@@ -1,2 +1,5 @@
 # completion
 .zcompdump*
+
+# macOS Terminal
+.zsh_sessions

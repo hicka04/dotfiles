@@ -1,9 +1,12 @@
 .idea
-.config/jgit
-.config/zsh/.zsh_sessions
+
+# Application data in ~/.config
+.config/1Password
 .config/gh
-.config/swiftpm
 .config/github-copilot
+.config/iterm2
+.config/jgit
+.config/raycast
 
 .claude/settings.local.json
 *.local

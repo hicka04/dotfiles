@@ -1,3 +1,4 @@
+export ZDOTDIR=${HOME}/.config/zsh
 [[ -f ${ZDOTDIR}/.zshenv.local ]] && source ${ZDOTDIR}/.zshenv.local
 export XDG_CACHE_HOME=${HOME}/.cache
 export XDG_STATE_HOME=${HOME}/.local/state
