@@ -1,6 +1,9 @@
 [settings]
 idiomatic_version_file_enable_tools = ["ruby"]
 
+[settings.dotfiles]
+root = "~/ghq/github.com/hicka04/dotfiles"
+
 [settings.github]
 use_git_credentials = true
 
@@ -34,14 +37,16 @@ adopt = true
 "brew-cask:visual-studio-code" = "latest"
 "brew-cask:vivaldi" = "latest"
 
-[bootstrap.files."/etc/zshenv"]
-os = "macos"
-source = "../../zshenv"
-replace = true
-
 [bootstrap.directories."~/.local/state/zsh"]
 
 [dotfiles]
-"~/.config/karabiner" = { source = "../karabiner" }
-"~/Library/LaunchAgents" = { source = "../../LaunchAgents", mode = "symlink-each" }
-"~/Library/Developer/Xcode/UserData/FontAndColorThemes/Monokai.xccolortheme" = { source = "../../Xcode/Monokai.xccolortheme" }
+"~/.config/agents" = {}
+"~/.config/ghostty" = {}
+"~/.config/git" = {}
+"~/.config/karabiner" = {}
+"~/.config/mise" = {}
+"~/.config/tmux" = {}
+"~/.config/zsh" = {}
+"~/.zshenv" = { source = "~/ghq/github.com/hicka04/dotfiles/.config/zsh/.zshenv" }
+"~/Library/LaunchAgents" = { source = "~/ghq/github.com/hicka04/dotfiles/LaunchAgents", mode = "symlink-each" }
+"~/Library/Developer/Xcode/UserData/FontAndColorThemes/Monokai.xccolortheme" = { source = "~/ghq/github.com/hicka04/dotfiles/Xcode/Monokai.xccolortheme" }

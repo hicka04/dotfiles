@@ -9,9 +9,9 @@
       <string>/bin/sh</string>
       <string>-c</string>
       <string>
-        ANDROID_USER_HOME="$HOME/.android"
+        CLAUDE_CONFIG_DIR="$HOME/ghq/github.com/hicka04/dotfiles/.config/claude"
         /bin/launchctl setenv \
-          ANDROID_USER_HOME "$ANDROID_USER_HOME"
+          CLAUDE_CONFIG_DIR "$CLAUDE_CONFIG_DIR"
       </string>
     </array>
     <key>RunAtLoad</key>

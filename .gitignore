@@ -1,9 +1,4 @@
 .idea
-.config/jgit
-.config/zsh/.zsh_sessions
-.config/gh
-.config/swiftpm
-.config/github-copilot
 
 .claude/settings.local.json
 *.local
