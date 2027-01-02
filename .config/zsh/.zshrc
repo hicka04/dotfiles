@@ -142,12 +142,3 @@ function ghq-fzf() {
 }
 zle -N ghq-fzf
 bindkey "^g" ghq-fzf
-
-# List entries in ~/.config that are neither linked to dotfiles nor ignored
-() {
-  local -a ignored=(1Password cmux gh github-copilot iterm2 jgit raycast swiftpm)
-  local entry
-  for entry in ${HOME}/.config/*(N^@); do
-    (( ${ignored[(Ie)${entry:t}]} )) || print "Not managed by dotfiles: ${entry}"
-  done
-}
